@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "idna-3.7.tar.gz",
+      "gost12": "b28e3cd9d3bfe71272fb679aae59f08f2ff1e39b49a576a39d454e2c89247a47",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "idna-3.7.tar.gz",
+      "remote_url": "https://files.pythonhosted.org/packages/source/i/idna/idna-3.7.tar.gz",
+      "sha256": "028ff3aadf0609c1fd278d8ea3089299412a7a8b9bd005dd08b9f8285bcb5cfc",
+      "size": 189575,
+      "token": "https://files.pythonhosted.org/packages/source/i/idna/idna-3.7.tar.gz",
+      "wanted": "idna-3.7.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-idna",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.7-1",
+    "name": "python3-idna",
+    "release": "1",
+    "version": "3.7"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-idna.spec",
+    "gost12": "808203f326118b15cd6600b25808ffb354ab15f54b0f5dda99c235b448ca3f65",
+    "preprocessed_sha256": "1ca7a802bf8e06f6ae8d662662622c13ca60ee3c5a2cfd5899fef63ee260718b",
+    "sha256": "3b676d4011e42ab6fb74eca9ce7ab56f9bf8b1f628b8a7da0802c4774df7b63d"
+  }
+}

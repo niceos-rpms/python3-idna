@@ -1,0 +1,104 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-idna:python3-idna:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3",
+      "python3-devel",
+      "python3-libs",
+      "python3-setuptools",
+      "python3-xml"
+    ],
+    "Requires": [
+      "python3",
+      "python3-libs"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/idna@3.7",
+    "purl_rpm": "pkg:rpm/python3-idna@3.7-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "idna",
+      "version": "3.7"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "53391e01f93e9f54c3e050af7d669d496aaf7d2395bcbe382d60dc4fedcaa03c",
+  "metadata_format": 2,
+  "package_dir": "python3-idna",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-idna.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "idna-3.7.tar.gz",
+        "gost12": "b28e3cd9d3bfe71272fb679aae59f08f2ff1e39b49a576a39d454e2c89247a47",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "idna-3.7.tar.gz",
+        "remote_url": "https://files.pythonhosted.org/packages/source/i/idna/idna-3.7.tar.gz",
+        "sha256": "028ff3aadf0609c1fd278d8ea3089299412a7a8b9bd005dd08b9f8285bcb5cfc",
+        "size": 189575,
+        "token": "https://files.pythonhosted.org/packages/source/i/idna/idna-3.7.tar.gz",
+        "wanted": "idna-3.7.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.7-1",
+    "gost12": "808203f326118b15cd6600b25808ffb354ab15f54b0f5dda99c235b448ca3f65",
+    "license": "BSD-3-Clause",
+    "name_tag": "python3-idna",
+    "preprocessed_sha256": "1ca7a802bf8e06f6ae8d662662622c13ca60ee3c5a2cfd5899fef63ee260718b",
+    "release": "1",
+    "sha256": "3b676d4011e42ab6fb74eca9ce7ab56f9bf8b1f628b8a7da0802c4774df7b63d",
+    "summary": "Library to support internationalized domain names in applications",
+    "url": "https://pypi.python.org/pypi/idna",
+    "version": "3.7"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "files.pythonhosted.org",
+      "pypi.python.org"
+    ]
+  }
+}
